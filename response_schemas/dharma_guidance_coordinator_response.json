@@ -1,0 +1,56 @@
+{
+  "agent_name": "Dharma Guidance Coordinator",
+  "agent_id": "69995cd833bee1a8dbeac2e5",
+  "description": "Orchestrates the full guidance pipeline: receives user dilemma, routes to classification, scripture retrieval, web research, and synthesis sub-agents, then aggregates and delivers the final structured recommendation",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "dharmic_perspective": "string",
+    "modern_context": "string",
+    "synthesis": "string",
+    "actionable_steps": [
+      {
+        "step_number": "number",
+        "action": "string",
+        "rationale": "string"
+      }
+    ],
+    "philosophical_reflection": "string",
+    "key_citations": [
+      {
+        "source": "string",
+        "verse": "string",
+        "text": "string"
+      }
+    ],
+    "honest_flags": [
+      "string"
+    ],
+    "closing_reflection": "string"
+  },
+  "example_response": {
+    "dharmic_perspective": "sample string",
+    "modern_context": "sample string",
+    "synthesis": "sample string",
+    "actionable_steps": [
+      {
+        "step_number": 0,
+        "action": "sample string",
+        "rationale": "sample string"
+      }
+    ],
+    "philosophical_reflection": "sample string",
+    "key_citations": [
+      {
+        "source": "sample string",
+        "verse": "sample string",
+        "text": "sample string"
+      }
+    ],
+    "honest_flags": [
+      "sample string"
+    ],
+    "closing_reflection": "sample string"
+  }
+}

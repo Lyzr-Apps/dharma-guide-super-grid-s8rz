@@ -1,0 +1,29 @@
+{
+  "manager": {
+    "name": "Dharma Guidance Coordinator",
+    "agent_id": "69995cd833bee1a8dbeac2e5"
+  },
+  "sub_agents": [
+    {
+      "name": "Dharma Analyzer Agent",
+      "agent_id": "69995cb2a4f57aa46126cb6f"
+    },
+    {
+      "name": "Scripture Retriever Agent",
+      "agent_id": "69995cb21b86f70befdb22eb",
+      "has_knowledge_base": true,
+      "rag_id": "69995c7ce12ce168202fd01f",
+      "rag_name": "dharmascriptureskb8p1a"
+    },
+    {
+      "name": "Modern Evidence Agent",
+      "agent_id": "69995cc21b86f70befdb22f0",
+      "provider": "perplexity",
+      "model": "sonar-pro"
+    },
+    {
+      "name": "Synthesis & Recommendation Agent",
+      "agent_id": "69995cb3a63b170a3b817006"
+    }
+  ]
+}
